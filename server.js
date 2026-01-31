@@ -7,7 +7,7 @@ const app = express();
 app.use(express.json());
 
 app.use(cors({
-  origin: ["http://localhost:3001", "http://127.0.0.1:3001", "https://llm-api-4pah.onrender.com", "https://glowing-lebkuchen-91153a.netlify.app/"],
+  origin: ["http://localhost:3001", "http://127.0.0.1:3001", "https://llm-api-4pah.onrender.com", "https://glowing-lebkuchen-91153a.netlify.app"],
   methods: ["GET", "POST", "OPTIONS"],
   credentials: true,
   allowedHeaders: ["Content-Type", "Authorization"],
